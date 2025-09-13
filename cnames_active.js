@@ -1274,6 +1274,7 @@ var cnames_active = {
   "gosling": "gosling-lang.github.io/gosling.js",
   "gost-cli": "minecraftpublisher.github.io/gost-cli",
   "gotanda": "gotandajs.github.io",
+  "governmenofthesr": "iloilogamersangpilipinas.github.io/OfficerPhil",
   "govind": "emgk.github.io",
   "gr": "cname.vercel-dns.com", // noCF
   "grab": "vtempest.github.io/grab-api",
